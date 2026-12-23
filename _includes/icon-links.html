@@ -6,6 +6,8 @@
   <li class="icon-link-item">
     <a
       href="{{ site.resume_social_links.resume_github_url }}"
+      aria-label="GitHub"
+      title="GitHub"
       class="icon-link"
       itemprop="url"
       >{% include icons/icon-github.html %}</a
@@ -54,6 +56,8 @@
   <li class="icon-link-item">
     <a
       href="{{ site.resume_social_links.resume_linkedin_url }}"
+      aria-label="LinkedIn"
+      title="LinkedIn"
       class="icon-link"
       itemprop="url"
       >{% include icons/icon-linkedin.html %}</a
@@ -73,10 +77,18 @@
   </li>
   {% endif %}
 
-  <!-- Website link
-  {% if site.resume_social_links.resume_website_url %}
-  <li class="icon-link-item"><a href="{{ site.resume_social_links.resume_website_url }}" class="icon-link" itemprop="url">{% include icons/icon-website.html %}</a></li>
+  <!-- Field Notes link -->
+  {% if site.resume_social_links.resume_field_notes_url %}
+  <li class="icon-link-item">
+    <a
+      href="{{ site.resume_social_links.resume_field_notes_url }}"
+      aria-label="Field Notes"
+      title="Field Notes"
+      class="icon-link"
+      itemprop="url"
+      >{% include icons/icon-website.html %}</a
+    >
+  </li>
   {% endif %}
-  -->
 </ul>
 {% endif %}
